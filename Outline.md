@@ -1,0 +1,1 @@
+This is an Outline of the Project, what it does and basically how it does it
