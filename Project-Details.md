@@ -1,4 +1,4 @@
-## News Discussion Forum 
+## News Discussion Forum ![](https://github.com/FourthYearSW/GO-SPA/blob/master/gopher.png)
 
 
 ### Contributors
