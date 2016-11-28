@@ -17,6 +17,15 @@ This is a single page web application designed and built by a team of four. It i
 
 **Why use this application?**<br />
 This website provides a fun and hassle free way to read and discuss the latest news. Using the website means people don't have to sift through endless amounts of articles from many different news outlets. We pick the current top story and deliver it to people free of all other noise and distractions that the original websites create. It also provides the opportunity to have a live discussion with others on the news story by allowing people to post comments on their thoughts and views. The story stays up for a certain amount of time before it is replaced by a new story and a new discussion can begin.
+
+**How use this application?**<br />
+This application works like any other website, once you have the URL you can access the home page. We do the work of getting you the news, you just have to read it and if you feel like it, you can leave a comment or engage in a full discussion with other readers.
+
+**Summary**<br />
+In terms of a user that's all there is to know. If you want to know about the technical specifications and what work went into the project them read on
+
+ 
+
  
 
 
