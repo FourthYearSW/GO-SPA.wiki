@@ -24,12 +24,21 @@ This application works like any other website, once you have the URL you can acc
 **Summary**<br />
 In terms of a user that's all there is to know. If you want to know about the technical specifications and what work went into the project them read on
 
- 
+# Technical Specification
 
- 
+**Languages**
+* Javascript
+* GO
+
+**Frameworks**
+ * Iris - Go framework
+
+**Databases**
+ * MongoDB
+
+**Cloud Application Platforms**
+ * Heroku
 
 
-### Languages
 
-### Frameworks
 
