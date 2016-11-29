@@ -22,7 +22,7 @@ This website provides a fun and hassle free way to read and discuss the latest n
 This application works like any other website, once you have the URL you can access the home page. We do the work of getting you the news, you just have to read it and if you feel like it, you can leave a comment or engage in a full discussion with other readers.
 
 **Summary**<br />
-In terms of a user that's all there is to know. If you want to know about the technical specifications and what work went into the project then read on.
+In terms of a user, that's all there is to know. If you want to know about the technical specifications and what work went into the project then read on.
 
 # Technical Specification
 
@@ -46,5 +46,5 @@ In terms of a user that's all there is to know. If you want to know about the te
 This project uses Jquery for the client side, the GO framework Iris for the server and MongoDB for persistent storage. MongoDB is hosted on mLab through the Heroku cloud platform. We use an Heroku account to sign in to mLab. 
 
 **How we get the Guardian API**<br />
-When a user accesses the home page or refreshes the home page then the server uses a GET method to retrieve an article from the Guardian website's API. 
+When a user accesses the home page or refreshes the home page then the server uses a GET method to retrieve an article from the Guardian website's API. We are retrieving JSON and storing it into a struct. We then run through the struct using the Range loop to extract the parts of the JSON we need. We extract the latest article, its title and the URL of the article and these get displayed to the user on the home page
 
