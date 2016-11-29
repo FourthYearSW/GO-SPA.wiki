@@ -98,3 +98,8 @@ These files are on the client side and are used to display information to the us
 
 ## Other Files<br />
 There are other files in the project folder such as the README file and the gitignore file. These files are not integral to the project and will not affect the project if removed.
+
+# Database
+The application uses MongoDB which is hosted by mLab. The server opens and closes connections to the database when there is a request for information or when information needs to be sent to the database. Data is stored in MongoDB as a 'Document' and these Documents are stored using BSON (binary JSON).
+
+## Document Structure<br />
