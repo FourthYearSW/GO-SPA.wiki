@@ -76,6 +76,9 @@ Project
 |----README.md
 ```
 
+## _Note_
+The Iris framework considers the 'templates' folder as the root folder. For this reason, all HTML files that are needed for the client side are placed in there.
+
 ## Server Side Files<br />
 These files are all server side and are used to take care of all the server operations. 
 
@@ -85,3 +88,13 @@ These files are all server side and are used to take care of all the server oper
 | main.go| This is the main file for the server. It handles all the GET and POST requests. The functions here handle the API and database operations. It is in this file that the server is started and the port number is set. |
 | article.go|This file contains a struct that holds details about the articles|
 | comment.go|This file contains a struct that holds details about the comments|
+
+## Client Side Files<br />
+These files are on the client side and are used to display information to the user
+
+|HTML|Description|
+|---	|---	|
+|index.html|The one page that is used to display all information to the user |
+
+## Other Files<br />
+There are other files in the project folder such as the README file and the gitignore file. These files are not integral to the project and will not affect the project if removed.
