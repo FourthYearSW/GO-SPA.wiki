@@ -48,3 +48,5 @@ This project uses Jquery for the client side, the GO framework Iris for the serv
 **How we get the Guardian API**<br />
 When a user accesses the home page or refreshes the home page then the server uses a GET method to retrieve an article from the Guardian website's API. We are retrieving JSON and storing it into a struct. We then run through the struct using the Range loop to extract the parts of the JSON we need. We extract the latest article, its title and the URL of the article and these get displayed to the user on the home page. The article title, the article text itself and the URL are stored in the database the first time the article is retrieved from The Guardian
 
+**How we post the user comments**<br />
+On the home page, there is a text area when the user can enter a comment and post it to the comment section of the page. These comments are sent to the server which in turn are sent to the database and they are tied to the article which they belong to.
