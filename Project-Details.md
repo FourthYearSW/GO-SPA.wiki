@@ -13,7 +13,7 @@
 <br />
 # Introduction
 **What is it?**<br />
-This is a single page web application designed and built by a team of four. It is a website that retrieves news articles from _The Guardian_ website and creates an anonymous forum where people can log on to have a discussion on the current news story. 
+This is a single page web application designed and built by a team of four. It is a website that retrieves news articles from _The Guardian_ website and creates an anonymous forum where people have a discussion on the current news story. 
 
 **Why use this application?**<br />
 This website provides a fun and hassle free way to read and discuss the latest news anonymously. Using the website means people don't have to sift through endless amounts of articles from many different news outlets. We pick the current top story and deliver it to people free of all other noise and distractions that the original websites create. It also provides the opportunity to have a live discussion with others on the news story by allowing people to post comments on their thoughts and views. The story stays up for a certain amount of time before it is replaced by a new story and a new discussion can begin.
@@ -44,6 +44,8 @@ In terms of a user, that's all there is to know. If you want to know about the t
 
 **How the application architecture is designed and connected**<br />
 This project uses Jquery for the client side, the GO framework Iris for the server and MongoDB for persistent storage. MongoDB is hosted on mLab through the Heroku cloud platform. We use an Heroku account to sign in to mLab. 
+
+<div align="center"><img src ="https://github.com/FourthYearSW/GO-SPA/blob/master/ProjectArchitecture.jpg" height="600" width="800" /></div>
 
 **How we get the Guardian API**<br />
 When a user accesses the home page or refreshes the home page then the server uses a GET method to retrieve an article from the Guardian website's API. We are retrieving JSON and storing it into a struct. We then run through the struct using the Range loop to extract the parts of the JSON we need. We extract the latest article, its title and the URL of the article and these get displayed to the user on the home page. The article title, the article text itself and the URL are stored in the database the first time the article is retrieved from The Guardian
