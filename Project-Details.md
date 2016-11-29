@@ -76,12 +76,12 @@ Project
 |----README.md
 ```
 
-## Go Files<br />
-The go files are all server side and are used to take care of all the server operations
+## Server Side Files<br />
+These files are all server side and are used to take care of all the server operations. 
 
 
 |   GO	|   Description|
 |---	|---	|
 | main.go| This is the main file for the server. It handles all the GET and POST requests. The functions here handle the API and database operations. It is in this file that the server is started and the port number is set. |
-| Article.go|This file contains a struct that holds details about the articles|
-|   	|   	|
+| article.go|This file contains a struct that holds details about the articles|
+| comment.go|This file contains a struct that holds details about the comments|
