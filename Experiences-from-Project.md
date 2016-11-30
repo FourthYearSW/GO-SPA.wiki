@@ -21,7 +21,7 @@ Another task that was new to us was having a remote database with which our appl
 ## What we might do differently
 There are a few things that we would probably do differently if we were to do this project again. 
 
-1. We would not mix frameworks within the one project. At one point we had two frameworks in the project each doing a different task. Individually these could do their specific task with no problem but when we needed to combine these parts of the project we were getting a lot of problems. The problems we bad enough that we had to scrap one of the frameworks and choose one to be the main framework. In the end, we chose Iris which worked for us but it meant having to convert code from one framework into another and this was time-consuming. 
+1. **We would not mix frameworks within the one project.** At one point we had two frameworks in the project each doing a different task. Individually these could do their specific task with no problem but when we needed to combine these parts of the project we were getting a lot of problems. The problems we bad enough that we had to scrap one of the frameworks and choose one to be the main framework. In the end, we chose Iris which worked for us but it meant having to convert code from one framework into another and this was time-consuming. 
 
 2. Heroku?
 
