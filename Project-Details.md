@@ -105,3 +105,47 @@ There are other files in the project folder such as the README file and the giti
 The application uses MongoDB which is hosted by mLab. The server opens and closes connections to the database when there is a request for information or when information needs to be sent to the database. Data is stored in MongoDB as a 'Document' and these Documents are stored using BSON (binary JSON).
 
 ## Document Structure<br />
+We have a collection of articles which holds the details of all the articles that have been viewed on the website. We also create a collection for each individual article which stores the ids and comments for that particular article.
+
+**Article Collection Structure** <br />
+```JSON
+
+{
+    "_id": "partial URL of article",
+    "name": "title of article",
+    "url": "full URL of article"
+}
+
+```
+
+_Example Entry in Article Collection_ 
+```JSON
+
+{
+    "_id": "law/2016/nov/30/kelloggs-unilever-nestle-child-labour-palm-oil-wilmar-amnesty",
+    "name": "Firms such as Kellogg's, Unilever and Nestlé 'use child-labour palm oil'",
+    "url": "https://www.theguardian.com/law/2016/nov/30/kelloggs-unilever-nestle-child-labour-palm-oil-wilmar-  amnesty"
+}
+
+```
+
+**Individual article Structure** <br />
+```JSON
+
+{
+    "_id": "unique id",
+    "comment": "comment made on particualr article"
+}
+
+```
+
+_Example Entry in 'Firms such as Kellogg's, Unilever and Nestlé 'use child-labour palm oil' Collection_ 
+```JSON
+
+{
+    "_id": "20161130000219",
+    "comment": "More bad news about child labour!"
+}
+
+```
+
