@@ -6,13 +6,26 @@ We worked together as a team of four and this was the first time for each of us 
 The scale of the project had to be reduced as we found our original idea was too large with too many features. It seemed like it was achievable when discussing our project early on but when it came to coding we realised we underestimated the amount of work parts of the project would take. At this point, we had to decide what parts were the most important for the project and we chose to have robustness over extra features. <br />
 For example, we had planned to have a user login but this was one of the features that was cut as the comments section was taking longer than expected. 
 
-## Scheduling
+## What we learned
+Web applications were not something we had worked a lot on previously and getting to build one was an eye opening experience. We learned a lot about the architecture involved in creating a web application especially as we have a database hosted remotely.
+
+We also hadn't worked much on servers in the past and being able to work on one during the project led to a much better understanding of their role in computing and what function they perform in a web application.
+
+The programming language GO was completely new to us and it had a steeper learning curve than we anticipated, however, we had the skills needed to learn the language so that we could build the server with it. 
+
+We learned more about the role which frameworks have when building web applications. There were many options out there that could be used to build a server in GO and having incorporated one into our project we learned how they can accelerate development. 
+
+Another task that was new to us was having a remote database with which our application could interact with. The database itself was new to us as we had not previously used MongoDB and this provided a challenge throughout the project. 
+
+## What we might do differently
+
+
 
 
 ## Reflection 
 
 
-## What we learned
 
 
-## What we might do differently
+
+
