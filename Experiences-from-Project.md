@@ -4,6 +4,7 @@ We worked together as a team of four and this was the first time for each of us 
 
 ## Scale
 The scale of the project had to be reduced as we found our original idea was too large with too many features. It seemed like it was achievable when discussing our project early on but when it came to coding we realised we underestimated the amount of work parts of the project would take. At this point, we had to decide what parts were the most important for the project and we chose to have robustness over extra features. <br />
+
 For example, we had planned to have a user login but this was one of the features that was cut as the comments section was taking longer than expected. 
 
 ## What we learned
@@ -18,6 +19,13 @@ We learned more about the role which frameworks have when building web applicati
 Another task that was new to us was having a remote database with which our application could interact with. The database itself was new to us as we had not previously used MongoDB and this provided a challenge throughout the project. 
 
 ## What we might do differently
+There are a few things that we would probably do differently if we were to do this project again. 
+
+1. We would not mix frameworks within the one project. At one point we had two frameworks in the project each doing a different task. Individually these could do their specific task with no problem but when we needed to combine these parts of the project we were getting a lot of problems. The problems we bad enough that we had to scrap one of the frameworks and choose one to be the main framework. In the end, we chose Iris which worked for us but it meant having to convert code from one framework into another and this was time-consuming. 
+
+2. Heroku?
+
+3. Angular?
 
 
 
