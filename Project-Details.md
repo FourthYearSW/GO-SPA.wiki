@@ -44,6 +44,10 @@ In terms of a user, that's all there is to know. If you want to know about the t
  * Visual Studio Code
  * IntelliJ Idea
 
+**Version Control Software**
+ * Git
+ * GitHub 
+
 # Technical Description
 
 **How the application architecture is designed and connected**<br />
