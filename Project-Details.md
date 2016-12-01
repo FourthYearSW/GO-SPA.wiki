@@ -53,6 +53,9 @@ When a user accesses the home page or refreshes the home page then the server us
 **How we post the user comments**<br />
 On the home page, there is a text area where the user can enter a comment and post it to the comment section of the page. These comments are sent to the server which in turn are sent to the database and they are tied to the article which they belong to. Comments are retrieved from the database using an ajax call from Jquery. Using this method we are able to display new comments from other users without having to refresh the page.
 
+**How we handle routing**<br />
+Routing is a technique used to display different states of content on a single page. When the user navigates to the home page of the application the story is loaded in. When the user posts a comment the application roots to another state and from there the comments can be read and more comments can be posted.
+
 # File Structure
 
 ```
