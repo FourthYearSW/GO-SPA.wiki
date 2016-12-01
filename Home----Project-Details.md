@@ -50,6 +50,13 @@ In terms of a user, that's all there is to know. If you want to know about the t
  * Git
  * GitHub 
 
+**Collaboration**
+ * Slack
+ * Google Drive
+
+**Project Management**
+ * Zube
+
 # Technical Description
 
 **How the application architecture is designed and connected**<br />
