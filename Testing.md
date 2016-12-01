@@ -7,6 +7,7 @@ for i := 0; i < len(comments); i++ {
     println(comments[i].Comment)
 }
 ```
+The above prints to serverside console the details retrieved from the remote database.
 
 _Example of client side testing using Vanilla Javascript_
 ```
