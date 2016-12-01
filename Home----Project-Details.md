@@ -32,6 +32,8 @@ In terms of a user, that's all there is to know. If you want to know about the t
 
 **Frameworks**
  * Iris - Go framework
+ * Jquery - Javascript framework
+ * Bootstrap - CSS framework
 
 **Databases**
  * MongoDB
