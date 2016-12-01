@@ -80,9 +80,7 @@ Project
 |    |-- user.go
 |
 |----templates
-|    |----js
-|    |    |-- script.js
-|    |   
+|    |
 |    |-- index.html
 |
 |----main.go
@@ -91,6 +89,8 @@ Project
 
 ## _Note_
 The Iris framework considers the 'templates' folder as the root folder. For this reason, all HTML files that are needed for the client side are placed in there.
+
+Iris didn't allow for clear separation of concerns therefore, we had to have our javascript code in our HTML page which is tightly coupled and doesn't allow for a good MVC design.
 
 ## Server Side Files<br />
 These files are all server side and are used to take care of all the server operations. 
