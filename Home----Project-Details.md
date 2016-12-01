@@ -61,6 +61,10 @@ In terms of a user, that's all there is to know. If you want to know about the t
  * Windows
  * Linux
 
+**Tools**
+ * Nano
+ * nMap
+
 # Technical Description
 
 **How the application architecture is designed and connected**<br />
