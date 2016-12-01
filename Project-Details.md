@@ -80,7 +80,6 @@ Project
 |    |-- user.go
 |
 |----templates
-|    |
 |    |-- index.html
 |
 |----main.go
