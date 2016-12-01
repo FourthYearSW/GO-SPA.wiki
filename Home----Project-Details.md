@@ -57,6 +57,10 @@ In terms of a user, that's all there is to know. If you want to know about the t
 **Project Management**
  * Zube
 
+**Operating Systems Used**
+ * Windows
+ * Linux
+
 # Technical Description
 
 **How the application architecture is designed and connected**<br />
