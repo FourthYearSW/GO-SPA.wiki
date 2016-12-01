@@ -23,15 +23,13 @@ There are a few things that we would probably do differently if we were to do th
 
 1. **We would not mix frameworks within the one project.** At one point we had two frameworks in the project each doing a different task. Individually these could do their specific task with no problem but when we needed to combine these parts of the project we were getting a lot of problems. The problems we bad enough that we had to scrap one of the frameworks and choose one to be the main framework. In the end, we chose Iris which worked for us but it meant having to convert code from one framework into another and this was time-consuming. 
 
-2. Heroku?
-
-3. Angular?
-
-
-
+2. **We would have started using Jquery earlier.** We had planned to use AngularJS at the start of the project but changed later to Jquery. We found that we didn't need some of the features of AngularJS as the Go framework we were using could provide the features we needed. There was also a steep learning curve with AngularJS that was taking up too much time especially since we had to learn another programming language in Go and learn other new technologies to us such as MongoDB.
 
 ## Reflection 
 
+When taking in account our overall experience working on the project we feel we learned a lot and found it a very valuable experience. The project was challenging but it was a good test for the skills we have gained during our time studying Software Development. 
+
+Learning and merging together so many different technologies into the one project took more effort than we expected. We spent a lot of time researching technologies and trying to implement them into our project. We estimate about 70% of our time was spent researching and then trying to implement these new technologies, we had to stop work on parts of the project once we found it wasn't going to produce the results we were looking for. At that point, we needed to redirect our efforts to researching other ways we could get these parts of the project working. By the time we had settled on all technologies that we knew would work for us that left the coding to be done which took up the final 30% of our time.
 
 
 
