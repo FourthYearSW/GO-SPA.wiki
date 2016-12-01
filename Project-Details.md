@@ -40,6 +40,10 @@ In terms of a user, that's all there is to know. If you want to know about the t
  * Heroku
  * mLab
 
+**Integrated Development Environments (IDEs)**
+ * Visual Studio Code
+ * IntelliJ Idea
+
 # Technical Description
 
 **How the application architecture is designed and connected**<br />
